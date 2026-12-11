@@ -10,10 +10,11 @@ This repository serves as a STARTER TEMPLATE for the Yearlong Programming Projec
 - `README.md` → Basic introduction to your project.
 
 ## Instructions:
-1. Choose a dataset from the `/data` folder (e.g., students.json, sales.json, movies.json, etc.).
-2. Write your Project Proposal using the provided template (`/docs/proposal_template.md`).
-3. Update this `README.md` to describe your project idea.
-4. Commit and push your changes to GitHub.
+1. Choose a dataset from the `/data` folder (e.g.,
+2. students.json, sales.json, movies.json, etc.).
+3. Write your Project Proposal using the provided template (`/docs/proposal_template.md`).
+4. Update this `README.md` to describe your project idea.
+5. Commit and push your changes to GitHub.
 
 ##  Getting Started
 - Fork or clone this repository.
